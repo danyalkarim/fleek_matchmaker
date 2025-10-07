@@ -1,0 +1,38 @@
+buyer_id,buyer_name,brand,L3,gender,grade,price,quantity,order_date,destination_country
+B001,Urban Thrift,Nike,Cargo Pants,Menswear,A,9.5,40,2025-09-25,UK
+B002,Y2K Closet,Adidas,Cargo Pants,Menswear,A,10.0,60,2025-09-18,USA
+B003,RetroDenim,Levi’s,Denim Jacket,Vintage Inspired,B,11.5,20,2025-09-14,Germany
+B004,Rewear Studio,Puma,Track Pants,Womenswear,A,8.2,35,2025-09-27,France
+B005,Second Skin,Zara,Denim Jacket,Vintage Inspired,B,10.8,25,2025-09-16,Italy
+B006,VintageHub,Nike,Cargo Pants,Menswear,A,9.2,45,2025-09-24,UK
+B007,Thrift City,Reebok,Track Pants,Menswear,B,7.8,30,2025-09-23,Spain
+B008,Velvet Racks,Levi’s,Denim Jacket,Vintage Inspired,A,11.3,40,2025-09-12,Germany
+B009,Urban Vault,Nike,Cargo Pants,Menswear,A,9.7,55,2025-09-20,UK
+B010,Retro Room,Adidas,Cargo Pants,Menswear,A,10.1,65,2025-09-19,USA
+B011,Thread Revival,Zara,Y2K Top,Womenswear,A,6.8,50,2025-09-21,France
+B012,Vintage Pulse,Reebok,Track Pants,Menswear,B,7.5,40,2025-09-22,Spain
+B013,OldSoul,Levi’s,Denim Jacket,Vintage Inspired,B,11.0,22,2025-09-13,Germany
+B014,Revibe Collective,Puma,Track Pants,Womenswear,A,8.4,38,2025-09-26,France
+B015,The Loop,Zara,Y2K Top,Womenswear,A,7.0,55,2025-09-17,Italy
+B016,Thrift Line,Nike,Cargo Pants,Menswear,A,9.4,42,2025-09-26,UK
+B017,Vintage Avenue,Adidas,Cargo Pants,Menswear,A,10.2,70,2025-09-15,USA
+B018,Retro Rack,Levi’s,Denim Jacket,Vintage Inspired,B,10.9,18,2025-09-09,Germany
+B019,Y2K House,Zara,Y2K Top,Womenswear,A,6.5,48,2025-09-24,Italy
+B020,Trend Revival,Puma,Track Pants,Womenswear,A,8.1,32,2025-09-29,France
+B021,Urban Studio,Reebok,Track Pants,Menswear,B,7.7,36,2025-09-25,Spain
+B022,Rewinded,Nike,Cargo Pants,Menswear,A,9.6,47,2025-09-19,UK
+B023,Thrift 101,Adidas,Cargo Pants,Menswear,A,9.8,68,2025-09-16,USA
+B024,Retro Fix,Zara,Y2K Top,Womenswear,A,7.2,52,2025-09-22,Italy
+B025,Denim District,Levi’s,Denim Jacket,Vintage Inspired,B,11.4,20,2025-09-11,Germany
+B026,UpCycle Lane,Local Maker,Patchwork Hoodie,Rework,A,12.0,15,2025-09-20,UK
+B027,Thread Again,Local Maker,Patchwork Hoodie,Rework,B,10.8,10,2025-09-19,USA
+B028,Remade Studio,Local Maker,Upcycled Denim,Rework,A,11.2,18,2025-09-21,Germany
+B029,Vintage Reborn,Local Maker,Reworked Jacket,Rework,B,10.4,22,2025-09-23,France
+B030,ReLove Boutique,Local Maker,Patchwork Hoodie,Rework,A,12.3,17,2025-09-28,Italy
+B031,Style Revival,Nike,Windbreaker,Vintage Inspired,B,9.1,25,2025-09-18,UK
+B032,Urban Edge,Adidas,Track Jacket,Vintage Inspired,A,9.8,33,2025-09-19,USA
+B033,Denim Revival,Levi’s,Reworked Jeans,Rework,B,10.6,14,2025-09-24,Germany
+B034,Second Wave,Zara,Crop Top,Womenswear,A,6.9,60,2025-09-26,France
+B035,Reboot Thrift,Puma,Sweatshirt,Menswear,B,8.7,30,2025-09-22,Spain
+B036,Remix Apparel,Reebok,Track Pants,Menswear,A,7.9,42,2025-09-25,Spain
+B037,The Thrift Edit,Levi’s,Denim Jacket,Vintage Inspired,A,11.7,25,2025-09-28,Germ
