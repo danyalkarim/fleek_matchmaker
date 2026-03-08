@@ -1,5 +1,5 @@
 # Fleek AI Supplier–Customer Matchmaker · Iteration 4.5 — Market-Aware + Conversion-Intelligence Suite
-# Author: Ahmed Saeed
+# Author: Danyal Karim
 
 import streamlit as st
 import pandas as pd
