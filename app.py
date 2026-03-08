@@ -1,5 +1,5 @@
 # 🧠 Fleek AI Supplier–Customer Matchmaker · Iteration 4.9 — Teal Edition
-# Author: Ahmed Saeed
+# Author: Danyal Karim
 # Features: Roman Urdu Guidance • Analyse Button • Dynamic Insights • Underrated Category Advisor
 
 import streamlit as st
